@@ -1,74 +1,51 @@
-# Hi, I'm Rita Zhang 👋
+# Hi, I'm Rita Zhang
 
-**Business, data and technology**
+[Personal website](https://yix-projects-collection.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yingxin-zhang-xyz/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_my_work-354B48)](https://yix-projects-collection.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yingxin-zhang-xyz/)
+## About
 
-## About me
+My background combines software development with experience in business analysis, data analytics and enterprise systems across retail, e-commerce, FMCG and financial services.
 
-My background is in software development and information technology, with professional experience across retail, e-commerce, consumer goods and financial services. I enjoy understanding how businesses and technology work together, improving processes, connecting systems and turning data into practical solutions.
+I've worked on system implementations, inventory and fulfilment workflows, reporting automation and user acceptance testing. I also build applications in my own time to explore new technologies and understand how solutions work from the user interface through to the underlying data and business logic.
 
-Outside of work, I build applications, explore new technologies and write about what I learn.
+**Master of Information Technology, RMIT University**
 
-Master of Information Technology — RMIT University
+## Technical & professional skills
 
-## Skills & tools
+| Area | Skills and technologies |
+| :--- | :--- |
+| **Business analysis** | Requirements elicitation, functional specifications, process mapping, user stories, acceptance criteria, UAT |
+| **Systems integration** | REST APIs, webhooks, data flows, CRM, ERP, POS, e-commerce and inventory systems |
+| **Data & business intelligence** | SQL, Excel, Power Query, Power BI, Tableau, data validation, reporting automation |
+| **Enterprise platforms** | Shopify, Salesforce, SAP, Anaplan, IQVIA, WordPress |
+| **Software development** | JavaScript, TypeScript, React, React Native, Vue.js, Next.js, Node.js, Express, MongoDB, Firebase |
+| **AI application development** | LLM integration, tool calling, agent workflows, rule-based automation and response validation (personal projects) |
+| **Delivery & collaboration** | Git, GitHub Actions, Vercel, Docker, Jest, Playwright, Jira, Confluence, Miro, Lucidchart, Figma |
 
-### Business analysis and systems
-Requirements gathering, process mapping, functional specifications, user stories, UAT, stakeholder collaboration, API integrations and data flows.
-
-**Tools:** Jira · Confluence · Miro · Lucidchart
-
-### Data and analytics
-SQL queries, data validation, reporting automation, dashboards, business performance analysis and data transformation.
-
-![SQL](https://img.shields.io/badge/SQL-336791)
-![Excel](https://img.shields.io/badge/Excel-217346)
-![Power Query](https://img.shields.io/badge/Power_Query-217346)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627)
-
-### Enterprise systems and digital commerce
-E-commerce workflows, inventory and fulfilment, CRM, POS, ERP and business planning.
-
-**Platforms:** Shopify · Salesforce · SAP · Anaplan · IQVIA · WordPress
-
-### Software development
-Building interfaces, connecting frontends and backends, working with REST APIs and understanding how data moves through applications.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
-![Vue](https://img.shields.io/badge/Vue-35495E?logo=vuedotjs&logoColor=4FC08D)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-
-Other technologies I have explored include PHP, C#, .NET, Angular, Svelte, GraphQL, MySQL and PostgreSQL.
-
-### AI and automation
-I use personal projects to explore AI agents, tool calling, model integration, business rules and workflow automation. My focus is on connecting AI to useful data and existing software, with reliable validation and fallbacks.
-
-### Development and design tools
-Git · GitHub · GitHub Actions · Vercel · Docker · Vite · Jest · Playwright · Figma
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ## Selected projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| WanderWhiz | Travel discovery, weather, events and trip planning | [Demo](https://wander-liard.vercel.app/) · [Code](https://github.com/Tracy-maker/wander) |
-| Online Shop | Storefront, administration and e-commerce backend | [Code](https://github.com/Tracy-maker/online-shop) |
-| Tax Calculator | Australian income tax and take-home pay estimates | [Demo](https://tax-calculator-lyart.vercel.app/) · [Code](https://github.com/Tracy-maker/tax_calculator) |
-| Flower Shop | Cross-platform floral shopping and gift selection prototype | [Code](https://github.com/Tracy-maker/flower_shop) |
-| Personal Portfolio | My experience, projects and writing | [Website](https://yix-projects-collection.vercel.app/) |
+| Project | Overview | Links |
+| :--- | :--- | :--- |
+| **WanderWhiz** | Travel planning and destination discovery, with weather, local events and external data integrations. | [Live demo](https://wander-liard.vercel.app/) · [Repository](https://github.com/Tracy-maker/wander) |
+| **Online Shop** | Full-stack e-commerce prototype with a customer storefront, administration interface and MongoDB backend. | [Repository](https://github.com/Tracy-maker/online-shop) |
+| **Tax Calculator** | Australian income tax and take-home pay estimates using a separate calculation engine. | [Live demo](https://tax-calculator-lyart.vercel.app/) · [Repository](https://github.com/Tracy-maker/tax_calculator) |
+| **Flower Shop** | Cross-platform retail prototype with product discovery, shopping bag and delivery or pickup selection. | [Repository](https://github.com/Tracy-maker/flower_shop) |
+| **Personal Portfolio** | Professional experience, software projects and design work. | [Website](https://yix-projects-collection.vercel.app/) |
 
-## Currently exploring
+## Current interests
 
-I'm interested in practical ways to combine software, data and AI. My current personal experiments include AI-assisted sales analysis, travel information retrieval and guided experiences for pay estimates and product recommendations.
+I'm exploring how language models can work with existing applications, particularly in sales and inventory analysis, information retrieval and workflow automation. My personal projects are a way to test these ideas using real interfaces, APIs and deterministic business rules.
 
-## Let's connect
-
-[Personal website](https://yix-projects-collection.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yingxin-zhang-xyz/) · [Contact](https://yix-projects-collection.vercel.app/contact)
