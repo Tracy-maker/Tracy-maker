@@ -34,16 +34,3 @@ I've worked on system implementations, inventory and fulfilment workflows, repor
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## Selected projects
-
-| Project | Overview | Links |
-| :--- | :--- | :--- |
-| **WanderWhiz** | Travel planning and destination discovery, with weather, local events and external data integrations. | [Live demo](https://wander-liard.vercel.app/) · [Repository](https://github.com/Tracy-maker/wander) |
-| **Online Shop** | Full-stack e-commerce prototype with a customer storefront, administration interface and MongoDB backend. | [Repository](https://github.com/Tracy-maker/online-shop) |
-| **Tax Calculator** | Australian income tax and take-home pay estimates using a separate calculation engine. | [Live demo](https://tax-calculator-lyart.vercel.app/) · [Repository](https://github.com/Tracy-maker/tax_calculator) |
-| **Flower Shop** | Cross-platform retail prototype with product discovery, shopping bag and delivery or pickup selection. | [Repository](https://github.com/Tracy-maker/flower_shop) |
-| **Personal Portfolio** | Professional experience, software projects and design work. | [Website](https://yix-projects-collection.vercel.app/) |
-
-
-
