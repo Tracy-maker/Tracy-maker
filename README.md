@@ -1,49 +1,74 @@
-# Hi there, I'm Yingxin Zhang 👋
+# Hi, I'm Rita Zhang 👋
 
-🔗 [GitHub](https://github.com/Tracy-maker) | 📧 [Email](mailto:ydlvns2020@outlook.com) | 💼 [LinkedIn](https://www.linkedin.com/in/yingxin-zhang-ba1028212/) | 🛠️ [Portfolio] [yix-projects-collection.vercel.app](https://yix-projects-collection.vercel.app/)
+**Business, data and technology**
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_my_work-354B48)](https://yix-projects-collection.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yingxin-zhang-xyz/)
 
-<table>
-<tr>
-<td>
-I'm a passionate software developer with a focus on creating secure and scalable SaaS applications, skilled in modern frameworks, CI/CD pipelines, TDD, and cloud technologies, enabling me to deliver robust and high-performance solutions. I thrive in agile environments, consistently transforming complex requirements into reliable applications that meet and exceed expectations. My adaptable nature ensures I stay ahead of the curve, continuously expanding my skill set to embrace new technologies and methodologies. Whether working on front-end or back-end development, I bring a comprehensive approach that drives success across diverse projects.
-</td>
-<td>
-<img src="https://cdn.dribbble.com/users/4055494/screenshots/15215756/media/d2b66c4ca0192aa26d103448b3d1518b.gif" width="200">
-</td>
-</tr>
-</table>
+## About me
 
+My background is in software development and information technology, with professional experience across retail, e-commerce, consumer goods and financial services. I enjoy understanding how businesses and technology work together, improving processes, connecting systems and turning data into practical solutions.
 
-## 🚀 Skills
+Outside of work, I build applications, explore new technologies and write about what I learn.
 
-- 🛠️ **Languages:** ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+Master of Information Technology — RMIT University
 
-- 🎨 **Front-end:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white).  
+## Skills & tools
 
-- ⚙️ **Back-end:**
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) 
-  ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat&logo=dotnet&logoColor=white) 
-  ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white) 
-  ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) 
-  ![RESTful API](https://img.shields.io/badge/RESTful_API-000000?style=flat&logo=postman&logoColor=white) 
-  ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+### Business analysis and systems
+Requirements gathering, process mapping, functional specifications, user stories, UAT, stakeholder collaboration, API integrations and data flows.
 
+**Tools:** Jira · Confluence · Miro · Lucidchart
 
-- 🗄️ **Databases:** ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black) ![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat&logo=appwrite&logoColor=white)
+### Data and analytics
+SQL queries, data validation, reporting automation, dashboards, business performance analysis and data transformation.
 
-- 🛠️ **Tools:** ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![Excel](https://img.shields.io/badge/Excel-217346)
+![Power Query](https://img.shields.io/badge/Power_Query-217346)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627)
 
-- 🧪 **Testing:** ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+### Enterprise systems and digital commerce
+E-commerce workflows, inventory and fulfilment, CRM, POS, ERP and business planning.
 
-- 📝 **CMS:** ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) ![WordPress Themes](https://img.shields.io/badge/WordPress_Themes-21759B?style=flat&logo=wordpress&logoColor=white) ![WordPress Plugins](https://img.shields.io/badge/WordPress_Plugins-21759B?style=flat&logo=wordpress&logoColor=white)
+**Platforms:** Shopify · Salesforce · SAP · Anaplan · IQVIA · WordPress
 
-- 🎨 **UI/UX Design:** ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-F7B500?style=flat&logo=sketch&logoColor=white)
+### Software development
+Building interfaces, connecting frontends and backends, working with REST APIs and understanding how data moves through applications.
 
-## 💬 Let's Connect
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/Vue-35495E?logo=vuedotjs&logoColor=4FC08D)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 
-Feel free to reach out to me for collaboration or any exciting opportunities. I'm always open to discussing new projects and ideas.
+Other technologies I have explored include PHP, C#, .NET, Angular, Svelte, GraphQL, MySQL and PostgreSQL.
 
----
+### AI and automation
+I use personal projects to explore AI agents, tool calling, model integration, business rules and workflow automation. My focus is on connecting AI to useful data and existing software, with reliable validation and fallbacks.
 
+### Development and design tools
+Git · GitHub · GitHub Actions · Vercel · Docker · Vite · Jest · Playwright · Figma
+
+## Selected projects
+
+| Project | What it does | Explore |
+| --- | --- | --- |
+| WanderWhiz | Travel discovery, weather, events and trip planning | [Demo](https://wander-liard.vercel.app/) · [Code](https://github.com/Tracy-maker/wander) |
+| Online Shop | Storefront, administration and e-commerce backend | [Code](https://github.com/Tracy-maker/online-shop) |
+| Tax Calculator | Australian income tax and take-home pay estimates | [Demo](https://tax-calculator-lyart.vercel.app/) · [Code](https://github.com/Tracy-maker/tax_calculator) |
+| Flower Shop | Cross-platform floral shopping and gift selection prototype | [Code](https://github.com/Tracy-maker/flower_shop) |
+| Personal Portfolio | My experience, projects and writing | [Website](https://yix-projects-collection.vercel.app/) |
+
+## Currently exploring
+
+I'm interested in practical ways to combine software, data and AI. My current personal experiments include AI-assisted sales analysis, travel information retrieval and guided experiences for pay estimates and product recommendations.
+
+## Let's connect
+
+[Personal website](https://yix-projects-collection.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yingxin-zhang-xyz/) · [Contact](https://yix-projects-collection.vercel.app/contact)
