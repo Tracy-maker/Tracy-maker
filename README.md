@@ -45,7 +45,5 @@ I've worked on system implementations, inventory and fulfilment workflows, repor
 | **Flower Shop** | Cross-platform retail prototype with product discovery, shopping bag and delivery or pickup selection. | [Repository](https://github.com/Tracy-maker/flower_shop) |
 | **Personal Portfolio** | Professional experience, software projects and design work. | [Website](https://yix-projects-collection.vercel.app/) |
 
-## Current interests
 
-I'm exploring how language models can work with existing applications, particularly in sales and inventory analysis, information retrieval and workflow automation. My personal projects are a way to test these ideas using real interfaces, APIs and deterministic business rules.
 
